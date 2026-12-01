@@ -1,0 +1,29 @@
+PAINEL DE GESTÃO DAS TRANSFERÊNCIAS — REGIÃO SUL
+Pacote preparado para teste/publicação no GitHub Pages.
+
+ESTADOS
+- Paraná: 399 municípios
+- Santa Catarina: 295 municípios
+- Rio Grande do Sul: 497 municípios
+
+ESTRUTURA
+- index.html na raiz
+- layers/ dados do qgis2web
+- styles/ simbologia e legendas do qgis2web
+- resources/ bibliotecas e popup customizado
+- webfonts/ fontes necessárias
+
+IMPORTANTE
+1. A geometria, simbologia e os rótulos originais do QGIS foram preservados.
+2. Foi aplicado apenas o layout/organização do popup no padrão visual consolidado do Maranhão.
+3. Para atualizar pelo navegador no GitHub, descompacte o ZIP e envie o CONTEÚDO da pasta para a raiz do repositório.
+4. Substitua os arquivos existentes quando solicitado.
+5. O index.html deve permanecer na raiz do repositório publicado no GitHub Pages.
+
+VALIDAÇÃO DE TAMANHO
+- Nenhum arquivo do pacote ultrapassa 10 MB.
+- O pacote possui aproximadamente 50 arquivos.
+- Adequado para upload pelo navegador do GitHub nos limites atuais por arquivo.
+
+OBSERVAÇÃO DE DADOS
+O campo QTDexec foi mantido exatamente como saiu do QGIS. O pacote não altera a regra de simbologia/rótulo.
